@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\data\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:data\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:controllers\\contactuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\data\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:data\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\controllers\\systemusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:controllers\\systemusercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\controllers\\classescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:controllers\\classescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\data\\systemuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:data\\systemuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|c:\\vs 2022\\gym management system\\gymmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{441C94DE-1A5B-4544-AC23-C8883E6DAACC}|GymManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainerRepository.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\TrainerRepository.cs",
+              "RelativeDocumentMoniker": "Data\\TrainerRepository.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\TrainerRepository.cs",
+              "RelativeToolTip": "Data\\TrainerRepository.cs",
+              "ViewState": "AQIAAAQAAACgZmZmZuYcwAQAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T13:33:08.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactUsController.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\ContactUsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactUsController.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\ContactUsController.cs",
+              "RelativeToolTip": "Controllers\\ContactUsController.cs",
+              "ViewState": "AQIAAAkAAADAmZmZmZk+wCEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T06:05:34.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MembersController.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "Controllers\\MembersController.cs",
+              "ViewState": "AQIAADcAAADAMjMzM5M6wFgAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T04:59:41.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Data\\AuthRepository.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\AuthRepository.cs",
+              "RelativeToolTip": "Data\\AuthRepository.cs",
+              "ViewState": "AQIAAAwAAACAy8zMzIwnwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T03:29:32.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAgwGsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T03:04:16.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAwBEAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T02:45:08.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SystemUserController.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\SystemUserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SystemUserController.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\SystemUserController.cs",
+              "RelativeToolTip": "Controllers\\SystemUserController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T18:33:16.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SystemUserRepository.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\SystemUserRepository.cs",
+              "RelativeDocumentMoniker": "Data\\SystemUserRepository.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Data\\SystemUserRepository.cs",
+              "RelativeToolTip": "Data\\SystemUserRepository.cs",
+              "ViewState": "AQIAAFYAAAAAlZmZmdkkwBAAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-25T18:30:05.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassesController.cs",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\ClassesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClassesController.cs",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\Controllers\\ClassesController.cs",
+              "RelativeToolTip": "Controllers\\ClassesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T04:51:07.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\VS 2022\\Gym Management System\\GymManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-25T04:31:44.835Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
